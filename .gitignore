@@ -16,3 +16,4 @@ Thumbs.db
 
 # Логи и прочее
 *.log
+.allure/
